@@ -1,0 +1,15 @@
+package academy.devdojo.maratonajava.javacore.ZZHpadroesdeprojeto.test;
+
+import academy.devdojo.maratonajava.javacore.ZZHpadroesdeprojeto.domain.AirCraftSingletonEager;
+
+public class AirCraftSingletonEagerTest01 {
+    public static void main(String[] args) {
+        bookSeat("1A");
+        bookSeat("1A");
+    }
+
+    private static void bookSeat(String seat){
+        AirCraftSingletonEager airCraftSingletonEager = AirCraftSingletonEager.getInstance();
+        System.out.println(airCraftSingletonEager.bookSeat(seat));
+    }
+}
